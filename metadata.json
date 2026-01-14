@@ -1,0 +1,5 @@
+{
+  "name": "Ark Breeding Tracker",
+  "description": "An application for Ark: Survival Evolved players to track dinosaur breeding stats. Enter male and female stats, then evaluate a baby's stats against the best of the breeding pool to see if it's an improvement.",
+  "requestFramePermissions": []
+}
